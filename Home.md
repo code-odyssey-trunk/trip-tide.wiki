@@ -1,5 +1,4 @@
 ## Overview
-
 TripTide is a modern trip planning application that helps users organize their travel itineraries efficiently. Built with Next.js and Supabase, it offers a seamless experience for creating, managing, and sharing trip plans.
 
 ## Key Features
